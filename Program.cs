@@ -1,7 +1,5 @@
 ﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Threading.Tasks;
+using System.IO;
 using System.Windows.Forms;
 
 namespace MetranTestTaskApplication
@@ -16,7 +14,17 @@ namespace MetranTestTaskApplication
         {
             Application.EnableVisualStyles();
             Application.SetCompatibleTextRenderingDefault(false);
+            string reportsDirrectoryPath = $@"{Path.GetDirectoryName(System.Reflection.Assembly.GetExecutingAssembly().Location)}\Reports";
+            CheckReportsDirrectory(reportsDirrectoryPath);
             Application.Run(new Form1());
+        }
+
+        static void CheckReportsDirrectory(string reportsDirrectoryPath)
+        {
+            if (!Directory.Exists(reportsDirrectoryPath))
+            {
+                Directory.CreateDirectory(reportsDirrectoryPath);
+            }
         }
     }
 }

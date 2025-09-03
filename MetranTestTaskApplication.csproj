@@ -46,6 +46,26 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="DataModel\Exceptions\RPMIsNotEnoughException.cs" />
+    <Compile Include="DataModel\Exceptions\RPMIsToMatchException.cs" />
+    <Compile Include="DataModel\Exceptions\SquareValueIsOutOfRangeException.cs" />
+    <Compile Include="DataModel\Exceptions\WrongHashCodePatternException.cs" />
+    <Compile Include="DataModel\TestObservation\ITestStateObservable.cs" />
+    <Compile Include="DataModel\TestingService\ITestingService.cs" />
+    <Compile Include="DataModel\TestingService\TestingService.cs" />
+    <Compile Include="DataModel\TestObservation\ITestStateObserver.cs" />
+    <Compile Include="DataModel\MetranTestResultReportVisitors\ITestResultReportVisitor.cs" />
+    <Compile Include="DataModel\MetranTestResultReportVisitors\ToFileTestResultReportVisitor.cs" />
+    <Compile Include="DataModel\MetranTestResults\ITestResult.cs" />
+    <Compile Include="DataModel\MetranTestResults\Test1Result.cs" />
+    <Compile Include="DataModel\MetranTestResults\Test2Result.cs" />
+    <Compile Include="DataModel\MetranTestResults\Test3Result.cs" />
+    <Compile Include="DataModel\MetranTestResults\TestResult.cs" />
+    <Compile Include="DataModel\Tests\ITest.cs" />
+    <Compile Include="DataModel\Tests\Test.cs" />
+    <Compile Include="DataModel\Tests\Test1.cs" />
+    <Compile Include="DataModel\Tests\Test2.cs" />
+    <Compile Include="DataModel\Tests\Test3.cs" />
     <Compile Include="Form1.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -79,5 +99,6 @@
   <ItemGroup>
     <None Include="App.config" />
   </ItemGroup>
+  <ItemGroup />
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>

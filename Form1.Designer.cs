@@ -47,9 +47,11 @@
             this.runTestButton.TabIndex = 0;
             this.runTestButton.Text = "Запустить тест";
             this.runTestButton.UseVisualStyleBackColor = true;
+            this.runTestButton.Click += new System.EventHandler(this.runTestButton_Click);
             // 
             // testsComboBox
             // 
+            this.testsComboBox.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
             this.testsComboBox.FormattingEnabled = true;
             this.testsComboBox.Location = new System.Drawing.Point(12, 12);
             this.testsComboBox.Name = "testsComboBox";
@@ -58,12 +60,14 @@
             // 
             // stopTestButton
             // 
+            this.stopTestButton.Enabled = false;
             this.stopTestButton.Location = new System.Drawing.Point(12, 47);
             this.stopTestButton.Name = "stopTestButton";
             this.stopTestButton.Size = new System.Drawing.Size(121, 34);
             this.stopTestButton.TabIndex = 2;
-            this.stopTestButton.Text = "остановить тест";
+            this.stopTestButton.Text = "Остановить тест";
             this.stopTestButton.UseVisualStyleBackColor = true;
+            this.stopTestButton.Click += new System.EventHandler(this.stopTestButton_Click);
             // 
             // label1
             // 
@@ -93,9 +97,9 @@
             this.applicationStateLabel.Location = new System.Drawing.Point(12, 7);
             this.applicationStateLabel.Margin = new System.Windows.Forms.Padding(10);
             this.applicationStateLabel.Name = "applicationStateLabel";
-            this.applicationStateLabel.Size = new System.Drawing.Size(84, 18);
+            this.applicationStateLabel.Size = new System.Drawing.Size(125, 18);
             this.applicationStateLabel.TabIndex = 0;
-            this.applicationStateLabel.Text = "Состояние";
+            this.applicationStateLabel.Text = "Ожидается ввод";
             // 
             // identifierEnterTextBox
             // 
@@ -111,9 +115,9 @@
             this.label3.ForeColor = System.Drawing.SystemColors.ActiveCaptionText;
             this.label3.Location = new System.Drawing.Point(8, 109);
             this.label3.Name = "label3";
-            this.label3.Size = new System.Drawing.Size(318, 24);
+            this.label3.Size = new System.Drawing.Size(344, 24);
             this.label3.TabIndex = 6;
-            this.label3.Text = "Введите идентификатор теста";
+            this.label3.Text = "Введите идентификатор изделия";
             // 
             // Form1
             // 
